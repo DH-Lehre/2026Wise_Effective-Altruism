@@ -55,9 +55,9 @@ Der Seminarplan ist **vorläufig**.
 | 22.12. | UNTERRICHTSFREI | - |
 | 29.12. | UNTERRICHTSFREI | - |
 | 05.01. | **3. Silicon Valley Ideologien** *longterminism* als schädliche Ideologie | Heva |
-| 12.01. | Der TESCREAL-Komplex | Meryem |
-| 19.01. | Solutionismus |  |
-| 26.01. | tba: Transhumanismus oder Was können wir tun? |  |
+| 12.01. | Sitzung entfällt: Vollversammlung | - |
+| 19.01. | Der TESCREAL-Komplex; Referat Madeleine | Meryem  |
+| 26.01. | Solutionismus |  |
 | 02.02. | Abschlusssitzung, Abschlussvorträge? | - |
 
 
@@ -486,24 +486,19 @@ Bitte lest zur Vorbereitung auf die Sitzung:
 
 * [Crary, Alice: The toxic ideology of longtermism (2023). In: Radical Philosophy, Vol. 214, p. 49-57.](https://www.radicalphilosophy.com/commentary/the-toxic-ideology-of-longtermism)
 
-## Sitzung am 12.01.
+## Sitzung am 19.01.
 
 Bitte lest zur Vorbereitung auf die Sitzung: 
 
 * [Gebru, Timnit und Torres, Émile P.: The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence (2024). In: First Monday. University of Illinois Libraries.](https://doi.org/10.5210/fm.v29i4.13636)
 
-## Sitzung am 19.01. 
+## Sitzung am 26.01. 
 
 Bitte lest zur Vorbereitung auf die Sitzung:
 
 * Morozov, E.: To Save Everything, Click Here: The Folly of Technological Solutionism (2013). Chapter I. (wird noch über das OLAT zur Verfügung gestellt)
 
-## Sitzung am 26.01.
-
-Bitte lest zur Vorbereitung auf die Sitzung:
-
-* tba
 
 ## Sitzung am 02.02.
 
-tba
+Abschlusspräsentationen
